@@ -5,10 +5,6 @@ UIAPduino Pro Micro CH32V003 と、秋月電子の0.96インチOLED（g112031、
 note「初心者の電子工作を淡々と書き綴るNOTE」（ProtoBench）で紹介しています。
 https://note.com/proto_bench
 
-## 注意
-
-画面とコマ数の目安は、パソコン上のシミュレータで確認した結果です。実機では未検証です。
-
 ## 配線
 
 | OLED | UIAPduino |
