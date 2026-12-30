@@ -1,3 +1,5 @@
+![PROTOBENCH](main-visual.jpg)
+
 # UIAPduino + OLED Sketches
 
 UIAPduino Pro Micro CH32V003 と、秋月電子の0.96インチOLED（g112031、128×64、I2C）で動くスケッチ集です。
